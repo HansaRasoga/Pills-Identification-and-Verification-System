@@ -1,0 +1,42 @@
+{
+  "class_indices": {
+    "almond": 0,
+    "barrel": 1,
+    "capsule": 2,
+    "diamond": 3,
+    "heart": 4,
+    "hexagon": 5,
+    "oblong": 6,
+    "octagon": 7,
+    "oval": 8,
+    "pentagon": 9,
+    "rectangle": 10,
+    "round": 11,
+    "shield": 12,
+    "square": 13,
+    "teardrop": 14,
+    "triangle": 15,
+    "unknown": 16,
+    "unsorted": 17
+  },
+  "idx_to_class": {
+    "0": "almond",
+    "1": "barrel",
+    "2": "capsule",
+    "3": "diamond",
+    "4": "heart",
+    "5": "hexagon",
+    "6": "oblong",
+    "7": "octagon",
+    "8": "oval",
+    "9": "pentagon",
+    "10": "rectangle",
+    "11": "round",
+    "12": "shield",
+    "13": "square",
+    "14": "teardrop",
+    "15": "triangle",
+    "16": "unknown",
+    "17": "unsorted"
+  }
+}
